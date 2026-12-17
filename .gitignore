@@ -1,0 +1,27 @@
+# Maven / Java
+target/
+dependency-reduced-pom.xml
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+
+# Segredos e configs locais
+local.settings.json
+.env
+*.tfvars
+!*.tfvars.example
+crash.log
+
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+.terraform.lock.hcl.bak
+
+# AWS CLI baixado para o projeto (não versionar)
+terraform/aws/
+awscliv2.zip
+*.zip

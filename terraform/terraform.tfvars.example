@@ -1,0 +1,10 @@
+# Copie para terraform.tfvars e preencha. O arquivo real NÃO deve ser commitado.
+# Alternativa: exporte as variáveis sensíveis como TF_VAR_db_password, TF_VAR_jwt_secret etc.
+
+lab_role_arn = "arn:aws:iam::<numero-da-conta>:role/LabRole"
+
+db_url      = "jdbc:postgresql://<host-do-banco>:5432/oficina"
+db_user     = "postgres"
+db_password = "<senha>"
+
+jwt_secret = "<segredo-base64-igual-ao-da-aplicacao>"
